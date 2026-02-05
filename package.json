@@ -1,0 +1,18 @@
+{
+  "name": "base-token-surveillance",
+  "version": "1.0.0",
+  "description": "24/7 monitoring for new Base tokens via DEXScreener",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "daemon": "node index.js --daemon"
+  },
+  "keywords": ["base", "dexscreener", "token", "surveillance", "crypto"],
+  "author": "lexispawn",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lexispawn/base-token-surveillance"
+  }
+}

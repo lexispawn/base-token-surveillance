@@ -1,0 +1,6 @@
+{
+  "minLiquidity": 100000,
+  "pollIntervalMs": 300000,
+  "chainId": "base",
+  "quietHours": null
+}
